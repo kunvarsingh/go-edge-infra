@@ -1,0 +1,22 @@
+# Binaries & build artifacts
+bin/
+dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.out
+
+# Environment & local state
+.env
+.env.local
+*.log
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
